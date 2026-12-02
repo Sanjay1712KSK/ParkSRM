@@ -3,6 +3,8 @@
 ParkSRM is a sustainable campus-parking prototype for SRMIST Kattankulathur. The web app uses Vite, React, TypeScript and Capacitor. It supports a browser-only showcase mode and an optional authenticated Supabase backend.
 
 > **Prototype boundary:** this is not an SRM-authorised parking service. Seeded zones and demo occupancy are illustrative. Do not enforce real penalties or use the prototype credits as money. A physical deployment requires approval, a surveyed slot inventory, privacy/security review and on-site operating procedures.
+>
+> Just a UI demo
 
 ## What works in the browser demo
 
